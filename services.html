@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services – A&amp;S Repair Services</title>
+  <meta name="description" content="Home repair services by A&S — plumbing, electrical, HVAC, handyman, drywall, appliance, doors, windows, and flooring. Honest pricing, fast scheduling." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231C1C1C'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23C8102E' font-size='14' font-family='serif' font-weight='900'%3EA%26S%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+
+<!-- ═══ NAV ═══ -->
+<header>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="logo" aria-label="A&S Repair Services — Home">
+        <span class="logo-wordmark">A<span class="amp">&amp;</span>S</span>
+        <span class="logo-divider" aria-hidden="true"></span>
+        <span class="logo-sub"><span>Repair</span><span>Services</span></span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="tel:+1XXXXXXXXXX" class="nav-phone" aria-label="Call us">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l1.48-.94a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          (XXX) XXX-XXXX
+        </a>
+        <a href="contact.html" class="btn btn-red btn-sm">Get a Quote</a>
+      </div>
+      <button class="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="mobile-nav" role="dialog" aria-label="Mobile navigation">
+    <ul class="mobile-nav-links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn-red">Get a Quote</a>
+  </div>
+</header>
+
+<!-- ═══ PAGE HERO ═══ -->
+<main>
+  <section class="page-hero" aria-label="Services page header">
+    <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1400&q=80');" aria-hidden="true"></div>
+    <div class="page-hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+        <span aria-current="page">Services</span>
+      </nav>
+      <h1>Home Repair Services</h1>
+      <p>
+        We handle the repairs you've been putting off — and the ones that can't wait.
+        Every job comes with honest pricing and a technician who actually knows what they're doing.
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══ SERVICE QUICKLINKS ═══ -->
+  <nav class="section" style="padding-top:48px; padding-bottom:48px; background:var(--cream);" aria-label="Jump to service">
+    <div class="section-inner">
+      <div style="display:flex; flex-wrap:wrap; gap:10px;">
+        <a href="#plumbing"   class="btn btn-outline btn-sm">Plumbing</a>
+        <a href="#electrical" class="btn btn-outline btn-sm">Electrical</a>
+        <a href="#hvac"       class="btn btn-outline btn-sm">HVAC</a>
+        <a href="#handyman"   class="btn btn-outline btn-sm">Handyman</a>
+        <a href="#drywall"    class="btn btn-outline btn-sm">Drywall &amp; Paint</a>
+        <a href="#appliance"  class="btn btn-outline btn-sm">Appliances</a>
+        <a href="#doors"      class="btn btn-outline btn-sm">Doors &amp; Windows</a>
+        <a href="#flooring"   class="btn btn-outline btn-sm">Flooring</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══ SERVICES DETAIL ═══ -->
+  <section class="section services-detail-section" aria-label="Service details">
+    <div class="section-inner">
+
+      <!-- Plumbing -->
+      <div id="plumbing" style="margin-bottom:72px; scroll-margin-top:90px;">
+        <div class="section-label" aria-hidden="true">Repair &amp; Service</div>
+        <h2 class="section-title">Plumbing Repair</h2>
+        <p class="section-desc">
+          Whether it's a slow drip or a pipe that's let loose, we get to it fast. We don't just mask the symptom — we find the source and fix it for good.
+        </p>
+        <div class="services-detail-grid">
+          <div class="sd-card fade-in">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Faucets &amp; Fixtures</h3>
+              <p class="sd-desc">Dripping faucets, loose handles, corroded fixtures, and running toilets waste water and money. We repair or replace them cleanly.</p>
+              <ul class="sd-items" role="list">
+                <li>Dripping faucets</li>
+                <li>Toilet repairs</li>
+                <li>Fixture replacement</li>
+                <li>Shut-off valves</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sd-card fade-in fade-delay-1">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Drains &amp; Pipes</h3>
+              <p class="sd-desc">Slow drains, clogs, and leaking pipes under the sink or in the wall. We clear the problem and check the line.</p>
+              <ul class="sd-items" role="list">
+                <li>Drain clearing</li>
+                <li>Pipe repair &amp; replacement</li>
+                <li>Under-sink leaks</li>
+                <li>Water pressure issues</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sd-card fade-in">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12h.01"/><path d="M15 12h.01"/><path d="M10 16c.5.3 1.1.5 2 .5s1.5-.2 2-.5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2z"/><path d="M8 9h0"/><path d="M16 9h0"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Water Heater Service</h3>
+              <p class="sd-desc">No hot water, inconsistent temperature, or a water heater making noise? We diagnose and repair or help you choose a replacement.</p>
+              <ul class="sd-items" role="list">
+                <li>Tank &amp; tankless units</li>
+                <li>Thermostat repair</li>
+                <li>Anode rod replacement</li>
+                <li>Unit flushing &amp; maintenance</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sd-card fade-in fade-delay-1">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Bathroom &amp; Kitchen</h3>
+              <p class="sd-desc">From garbage disposal repairs to shower valve replacements, we handle the plumbing inside your most-used rooms.</p>
+              <ul class="sd-items" role="list">
+                <li>Garbage disposal</li>
+                <li>Shower &amp; tub repair</li>
+                <li>Supply line replacement</li>
+                <li>P-trap &amp; drain assembly</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Electrical -->
+      <div id="electrical" style="margin-bottom:72px; scroll-margin-top:90px;">
+        <div class="section-label" aria-hidden="true">Repair &amp; Service</div>
+        <h2 class="section-title">Electrical Repair</h2>
+        <p class="section-desc">
+          Electrical problems aren't something to put off. We diagnose and fix the issue the right way — safely, and to code.
+        </p>
+        <div class="services-detail-grid">
+          <div class="sd-card fade-in">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Outlets &amp; Switches</h3>
+              <p class="sd-desc">Dead outlets, tripping breakers, flickering lights, switches that don't work. We identify the cause and fix it safely.</p>
+              <ul class="sd-items" role="list">
+                <li>Dead outlet repair</li>
+                <li>GFCI outlets</li>
+                <li>Switch replacement</li>
+                <li>Dimmer installation</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sd-card fade-in fade-delay-1">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Light Fixtures &amp; Fans</h3>
+              <p class="sd-desc">Ceiling fan installation, pendant lights, recessed lighting, and outdoor fixtures. We mount, wire, and test everything.</p>
+              <ul class="sd-items" role="list">
+                <li>Ceiling fan install</li>
+                <li>Recessed lighting</li>
+                <li>Outdoor &amp; security lights</li>
+                <li>Fixture replacement</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sd-card fade-in">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Panel &amp; Wiring</h3>
+              <p class="sd-desc">Breaker panel issues, tripped breakers that won't reset, and wiring problems that need a proper diagnosis. We assess and repair safely.</p>
+              <ul class="sd-items" role="list">
+                <li>Breaker replacement</li>
+                <li>Panel inspection</li>
+                <li>Circuit troubleshooting</li>
+                <li>Safety checks</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sd-card fade-in fade-delay-1">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Smart Home &amp; Add-ons</h3>
+              <p class="sd-desc">Thermostat installation, smart switch setup, EV charger outlet, and dedicated circuits for new appliances or equipment.</p>
+              <ul class="sd-items" role="list">
+                <li>Smart thermostat</li>
+                <li>EV outlet (240V)</li>
+                <li>Dedicated circuits</li>
+                <li>Smart switch wiring</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- HVAC -->
+      <div id="hvac" style="margin-bottom:72px; scroll-margin-top:90px;">
+        <div class="section-label" aria-hidden="true">Repair &amp; Service</div>
+        <h2 class="section-title">HVAC Service &amp; Repair</h2>
+        <p class="section-desc">
+          When your heat or AC goes out, it's not a "schedule for next week" situation. We move quickly on HVAC calls and get your system back up.
+        </p>
+        <div class="services-detail-grid">
+          <div class="sd-card fade-in">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.7 7.7a2.5 2.5 0 0 1 1.8 4.3H5.5a2.5 2.5 0 0 1 1.8-4.3"/><path d="M9 10v-5c0-1.1.9-2 2-2h2a2 2 0 0 1 2 2v5"/><path d="M9 18h6"/><path d="M12 18v4"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Heating Repair</h3>
+              <p class="sd-desc">Furnace not kicking on? Heat pump losing efficiency? We diagnose the issue and get your heating system working before temperatures drop.</p>
+              <ul class="sd-items" role="list">
+                <li>Furnace repair</li>
+                <li>Heat pump service</li>
+                <li>Thermostat repair</li>
+                <li>Igniter &amp; pilot issues</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sd-card fade-in fade-delay-1">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20"/><path d="M12 2v4"/><path d="M12 18v4"/><path d="M4.93 4.93l2.83 2.83"/><path d="M16.24 16.24l2.83 2.83"/><path d="M19.07 4.93l-2.83 2.83"/><path d="M7.76 16.24l-2.83 2.83"/><circle cx="12" cy="12" r="4"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">AC &amp; Cooling Repair</h3>
+              <p class="sd-desc">Unit not cooling, making noise, or cycling on and off constantly? We troubleshoot central AC, mini splits, and window units.</p>
+              <ul class="sd-items" role="list">
+                <li>Refrigerant recharge</li>
+                <li>Capacitor replacement</li>
+                <li>Condenser repair</li>
+                <li>Mini split service</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sd-card fade-in">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Air Quality &amp; Ductwork</h3>
+              <p class="sd-desc">Dusty rooms, uneven airflow, or allergies getting worse? We check your ducts, filters, and ventilation for issues affecting air quality.</p>
+              <ul class="sd-items" role="list">
+                <li>Filter replacement</li>
+                <li>Duct sealing</li>
+                <li>Vent cleaning</li>
+                <li>Airflow balancing</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sd-card fade-in fade-delay-1">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Seasonal Tune-Ups</h3>
+              <p class="sd-desc">Before the heat hits or the cold sets in, a system check keeps breakdowns from catching you off guard. We inspect, clean, and verify performance.</p>
+              <ul class="sd-items" role="list">
+                <li>Pre-season inspection</li>
+                <li>Coil cleaning</li>
+                <li>Drain line flush</li>
+                <li>System efficiency check</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Handyman -->
+      <div id="handyman" style="margin-bottom:72px; scroll-margin-top:90px;">
+        <div class="section-label" aria-hidden="true">General Service</div>
+        <h2 class="section-title">Handyman Services</h2>
+        <p class="section-desc">
+          The stuff that's been sitting on your to-do list for six months. We knock it out efficiently and do it right.
+        </p>
+        <div class="services-detail-grid">
+          <div class="sd-card fade-in">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 12-8.5 8.5a2.12 2.12 0 0 1-3-3L12 9"/><path d="M17.64 15 22 10.64"/><path d="m20.91 11.7-1.25-1.25c-.6-.6-.93-1.4-.93-2.25v-.86L16.01 4.6a5.56 5.56 0 0 0-3.94-1.64H9l.92.82A6.18 6.18 0 0 1 12 8.4v1.56l2 2h2.47l2.26 1.91"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Mounting &amp; Installation</h3>
+              <p class="sd-desc">TV wall mounts, shelving, mirrors, curtain rods, towel bars, and anything else that needs to go on a wall and stay there.</p>
+              <ul class="sd-items" role="list">
+                <li>TV mounting</li>
+                <li>Shelf installation</li>
+                <li>Curtain rod mounting</li>
+                <li>Bathroom accessories</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sd-card fade-in fade-delay-1">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Assembly &amp; Furniture</h3>
+              <p class="sd-desc">Flat-pack furniture, IKEA builds, office furniture, and storage systems. We assemble it properly so it doesn't wobble or fall apart.</p>
+              <ul class="sd-items" role="list">
+                <li>Flat-pack furniture</li>
+                <li>Bed frames</li>
+                <li>Desks &amp; shelving units</li>
+                <li>Outdoor furniture</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sd-card fade-in">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Home Maintenance</h3>
+              <p class="sd-desc">Caulking, weatherstripping, grout, small fixes around the house that add up. We knock out a list in one visit.</p>
+              <ul class="sd-items" role="list">
+                <li>Caulk &amp; grout repair</li>
+                <li>Weatherstripping</li>
+                <li>Caulking tubs &amp; showers</li>
+                <li>General fix-it tasks</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sd-card fade-in fade-delay-1">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Odd Jobs &amp; Repairs</h3>
+              <p class="sd-desc">Not every job fits a category. If something's broken, stuck, leaking, or just needs attention — we'll take a look at it.</p>
+              <ul class="sd-items" role="list">
+                <li>Gutter cleaning</li>
+                <li>Fence &amp; gate repair</li>
+                <li>Pressure washing</li>
+                <li>Misc. repairs</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Drywall & Paint -->
+      <div id="drywall" style="margin-bottom:72px; scroll-margin-top:90px;">
+        <div class="section-label" aria-hidden="true">Repair &amp; Finish</div>
+        <h2 class="section-title">Drywall &amp; Painting</h2>
+        <p class="section-desc">
+          Holes, cracks, water stains, and peeling paint make a room look neglected. We patch and paint so it looks like it never happened.
+        </p>
+        <div class="services-detail-grid">
+          <div class="sd-card fade-in">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M3 15h18"/><path d="M9 3v18"/><path d="M15 3v18"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Drywall Patching</h3>
+              <p class="sd-desc">Holes from doorknobs, anchors, or accidents. We patch, sand, and texture-match so the repair disappears.</p>
+              <ul class="sd-items" role="list">
+                <li>Small hole patching</li>
+                <li>Large panel repair</li>
+                <li>Texture matching</li>
+                <li>Smooth &amp; sand finish</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sd-card fade-in fade-delay-1">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22C6.5 22 2 17.5 2 12S6.5 2 12 2s10 4.5 10 10-4.5 10-10 10zm0 0v-5"/><path d="M12 7v5l4 2"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Water Damage Repair</h3>
+              <p class="sd-desc">Once the leak is fixed, the ceiling or wall still needs attention. We cut out the damaged section and replace it cleanly.</p>
+              <ul class="sd-items" role="list">
+                <li>Water-stained ceilings</li>
+                <li>Bulging drywall</li>
+                <li>Mold-affected drywall</li>
+                <li>Full panel replacement</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sd-card fade-in">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 11.5a7.5 7.5 0 0 0-7.5-7.5"/><path d="M19 11.5V19a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3h3.5"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Interior Painting</h3>
+              <p class="sd-desc">Single rooms or full interiors. We prep properly, protect surfaces, and apply paint evenly for a clean, lasting finish.</p>
+              <ul class="sd-items" role="list">
+                <li>Single-room painting</li>
+                <li>Trim &amp; baseboard</li>
+                <li>Ceiling painting</li>
+                <li>Accent walls</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sd-card fade-in fade-delay-1">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2H2v10l9.29 9.29a1 1 0 0 0 1.41 0l8.29-8.29a1 1 0 0 0 0-1.41L12 2z"/><path d="M7 7h.01"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Touch-Up &amp; Prep</h3>
+              <p class="sd-desc">Moving out, selling, or refreshing a room? We handle the paint touch-ups, scuff repairs, and surface prep that make a space look maintained.</p>
+              <ul class="sd-items" role="list">
+                <li>Scuff &amp; nick repair</li>
+                <li>Move-out touch-ups</li>
+                <li>Surface preparation</li>
+                <li>Primer &amp; seal coat</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Appliance -->
+      <div id="appliance" style="margin-bottom:72px; scroll-margin-top:90px;">
+        <div class="section-label" aria-hidden="true">Repair &amp; Diagnosis</div>
+        <h2 class="section-title">Appliance Repair</h2>
+        <p class="section-desc">
+          Replacing appliances is expensive. Often the repair is simpler and cheaper than you think. We diagnose it honestly — if repair doesn't make sense, we'll tell you.
+        </p>
+        <div class="services-detail-grid">
+          <div class="sd-card fade-in">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Washer &amp; Dryer</h3>
+              <p class="sd-desc">Not spinning, not draining, making noise, or not heating? We repair both front-load and top-load units.</p>
+              <ul class="sd-items" role="list">
+                <li>Drum &amp; belt repair</li>
+                <li>Drain pump replacement</li>
+                <li>Control board issues</li>
+                <li>Dryer heating element</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sd-card fade-in fade-delay-1">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/><path d="M9 21v-4"/><path d="M15 21v-4"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Dishwasher Repair</h3>
+              <p class="sd-desc">Not cleaning, not draining, leaking onto the floor, or won't start. We fix it so you stop washing dishes by hand.</p>
+              <ul class="sd-items" role="list">
+                <li>Spray arm repair</li>
+                <li>Drain motor</li>
+                <li>Door latch &amp; seal</li>
+                <li>Control panel</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sd-card fade-in">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M2 12h20"/><path d="M6 12V7"/><path d="M18 12V7"/><path d="M12 7V3"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Refrigerator Repair</h3>
+              <p class="sd-desc">Not cooling, making noise, freezing food, or water in the bottom. We diagnose and repair most major refrigerator issues.</p>
+              <ul class="sd-items" role="list">
+                <li>Compressor issues</li>
+                <li>Ice maker repair</li>
+                <li>Fan motor</li>
+                <li>Thermostat &amp; seals</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sd-card fade-in fade-delay-1">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Stove &amp; Oven Repair</h3>
+              <p class="sd-desc">Burner won't light, oven not heating, temperature off, or control board errors. We service gas and electric ranges.</p>
+              <ul class="sd-items" role="list">
+                <li>Burner igniter</li>
+                <li>Oven element</li>
+                <li>Temperature calibration</li>
+                <li>Control board</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Doors & Windows -->
+      <div id="doors" style="margin-bottom:72px; scroll-margin-top:90px;">
+        <div class="section-label" aria-hidden="true">Repair &amp; Service</div>
+        <h2 class="section-title">Doors &amp; Windows</h2>
+        <p class="section-desc">
+          Drafty, sticking, or broken doors and windows let in the weather and run up your energy bills. We fix the fit and seal.
+        </p>
+        <div class="services-detail-grid">
+          <div class="sd-card fade-in">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20V6a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v14"/><path d="M2 20h20"/><path d="M14 12v.01"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Door Repair &amp; Adjustment</h3>
+              <p class="sd-desc">Sticking doors, doors that don't latch, gaps at the frame, and hinges that have shifted. We re-hang, plane, and adjust for a proper fit.</p>
+              <ul class="sd-items" role="list">
+                <li>Sticking door planing</li>
+                <li>Hinge adjustment</li>
+                <li>Strike plate repair</li>
+                <li>Door frame repair</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sd-card fade-in fade-delay-1">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Lock &amp; Hardware</h3>
+              <p class="sd-desc">Deadbolts, doorknobs, locksets, and sliding door locks. We repair or replace hardware so your doors open, close, and lock properly.</p>
+              <ul class="sd-items" role="list">
+                <li>Lock repair</li>
+                <li>Deadbolt installation</li>
+                <li>Handle &amp; knob replacement</li>
+                <li>Sliding door track</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sd-card fade-in">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20"/><path d="M2 6h20"/><path d="M2 18h20"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Window Repair</h3>
+              <p class="sd-desc">Foggy double-pane glass, broken sash locks, windows that won't open or stay open. We repair the mechanism without full replacement when possible.</p>
+              <ul class="sd-items" role="list">
+                <li>Sash &amp; balance repair</li>
+                <li>Window lock repair</li>
+                <li>Broken glass replacement</li>
+                <li>Screen repair</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sd-card fade-in fade-delay-1">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Weatherstripping &amp; Seals</h3>
+              <p class="sd-desc">Drafts around doors and windows waste energy year-round. We replace worn weatherstripping, caulk gaps, and seal the envelope.</p>
+              <ul class="sd-items" role="list">
+                <li>Door weatherstripping</li>
+                <li>Window caulking</li>
+                <li>Door sweep replacement</li>
+                <li>Threshold sealing</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Flooring -->
+      <div id="flooring" style="scroll-margin-top:90px;">
+        <div class="section-label" aria-hidden="true">Repair &amp; Restoration</div>
+        <h2 class="section-title">Flooring Repair</h2>
+        <p class="section-desc">
+          Squeaky boards, cracked tiles, and buckled planks are more than cosmetic — they get worse if ignored. We handle targeted repairs without tearing up the whole floor.
+        </p>
+        <div class="services-detail-grid">
+          <div class="sd-card fade-in">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Tile &amp; Grout Repair</h3>
+              <p class="sd-desc">Cracked or loose tiles, deteriorated grout, chipped edges. We remove, replace, and regrout to match the surrounding floor.</p>
+              <ul class="sd-items" role="list">
+                <li>Tile replacement</li>
+                <li>Grout repointing</li>
+                <li>Loose tile re-setting</li>
+                <li>Tile chip repair</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sd-card fade-in fade-delay-1">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20"/><path d="M6 20V10"/><path d="M18 20V4"/><path d="M12 20v-7"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Hardwood Repair</h3>
+              <p class="sd-desc">Scratched, gouged, or water-damaged hardwood boards. We repair individual boards and match the finish to blend with the rest of the floor.</p>
+              <ul class="sd-items" role="list">
+                <li>Board replacement</li>
+                <li>Scratch &amp; gouge fill</li>
+                <li>Gap repair</li>
+                <li>Squeaky board fix</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sd-card fade-in">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Laminate &amp; LVP</h3>
+              <p class="sd-desc">Buckled planks, water-swollen edges, or sections that have popped up. We replace the affected area and re-lock the surrounding flooring.</p>
+              <ul class="sd-items" role="list">
+                <li>Plank replacement</li>
+                <li>Buckle &amp; warp repair</li>
+                <li>Transition strip repair</li>
+                <li>Edge &amp; corner repair</li>
+              </ul>
+            </div>
+          </div>
+          <div class="sd-card fade-in fade-delay-1">
+            <div class="sd-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <div class="sd-content">
+              <h3 class="sd-title">Subfloor &amp; Squeaks</h3>
+              <p class="sd-desc">A squeaky floor usually means the subfloor has shifted or separated. We secure it from above or below to eliminate the noise for good.</p>
+              <ul class="sd-items" role="list">
+                <li>Squeaky board repair</li>
+                <li>Subfloor fastening</li>
+                <li>Soft spot repair</li>
+                <li>Underlayment replacement</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ CTA BANNER ═══ -->
+  <section class="cta-banner" aria-labelledby="services-cta-heading">
+    <h2 id="services-cta-heading">Ready to Get It Fixed?</h2>
+    <p>Tell us what's going on. We'll get you scheduled and send a technician who knows what they're doing.</p>
+    <div class="cta-actions">
+      <a href="mailto:aandsrepaircorp@gmail.com" class="btn btn-white btn-lg">Email Us</a>
+      <a href="contact.html" class="btn btn-outline-w btn-lg">Contact Page</a>
+    </div>
+  </section>
+</main>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" aria-label="A&S Repair Services — Home">
+          <span class="logo-wordmark">A<span class="amp">&amp;</span>S</span>
+          <span class="logo-divider" aria-hidden="true"></span>
+          <span class="logo-sub"><span>Repair</span><span>Services</span></span>
+        </a>
+        <p class="footer-tagline">Fast, honest home repairs. We fix what's broken and stand behind our work.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="#plumbing">Plumbing Repair</a></li>
+          <li><a href="#electrical">Electrical Repair</a></li>
+          <li><a href="#hvac">HVAC Service</a></li>
+          <li><a href="#handyman">Handyman</a></li>
+          <li><a href="#drywall">Drywall &amp; Painting</a></li>
+          <li><a href="#appliance">Appliance Repair</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Get in Touch</h4>
+        <div class="footer-contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l1.48-.94a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <div><div class="fc-label">Phone</div><a href="tel:+1XXXXXXXXXX">(XXX) XXX-XXXX</a></div>
+        </div>
+        <div class="footer-contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <div><div class="fc-label">Email</div><a href="mailto:aandsrepaircorp@gmail.com">aandsrepaircorp@gmail.com</a></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year"></span> A&amp;S Repair Services. All rights reserved.</span>
+      <a href="mailto:aandsrepaircorp@gmail.com">aandsrepaircorp@gmail.com</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
